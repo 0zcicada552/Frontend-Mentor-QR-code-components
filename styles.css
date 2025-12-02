@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container, body {
+    width: 100%;
+    height: 100%;
+    background-color: hsl(212, 45%, 89%);
+    font-family: "Outfit", sans-serif;
+}
+
+.QR-card {
+    margin: 0 auto;
+    max-width: 215px;
+    height: 340px;
+    text-align: center;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 12px;
+    margin-top: 100px;
+    padding: 8px;
+}
+
+.QR-card img {
+    width: 195px;
+    height: 195px;
+    border-radius: 12px;
+}
+
+.QR-card-text {
+    padding: 0 8px;
+}
+
+.QR-card-text p:first-child {
+    color: hsl(218, 44%, 22%);
+    font-weight: 700;
+    margin:15px 0 12px;
+    font-size: 15px;
+}
+
+.QR-card-text p:last-child {
+    color: hsl(216, 15%, 48%);
+    font-weight: 300;
+    font-size: 10px
+}
